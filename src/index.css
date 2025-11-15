@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 30% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 28% 10%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 28% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 189 94% 43%;
+    --primary-foreground: 220 30% 8%;
+
+    --secondary: 220 25% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 25% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 189 94% 43%;
+    --accent-foreground: 220 30% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 25% 18%;
+    --input: 220 25% 15%;
+    --ring: 189 94% 43%;
+
+    --radius: 0.75rem;
+
+    --glass-background: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.15);
+    --glass-hover: rgba(255, 255, 255, 0.12);
+
+    --gradient-primary: linear-gradient(135deg, hsl(189 94% 43%), hsl(200 90% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(270 60% 50%), hsl(189 94% 43%));
+    --shadow-glow: 0 0 40px hsla(189 94% 43% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "liga" 1, "calt" 1;
+  }
+
+  .glass-card {
+    @apply bg-glass-background backdrop-blur-xl border border-glass-border rounded-2xl shadow-2xl;
+  }
+
+  .glass-button {
+    @apply bg-glass-background hover:bg-glass-hover backdrop-blur-md border border-glass-border transition-all duration-300;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-300 via-white to-sky-400 bg-clip-text text-transparent;
+  }
+}

@@ -1,0 +1,7 @@
+project_id = "sgrnmbuhyinatdeartpf"
+
+[functions.transcribe-audio]
+verify_jwt = true
+
+[functions.realtime-transcribe]
+verify_jwt = true
